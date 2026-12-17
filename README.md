@@ -1,6 +1,6 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Rudransh Jaiswal</h1>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<a href="https://pin.it/6R9mCh1Zn" target="_blank"><img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" /></a>
 
 ## 📌 About Me
 - 💡 <em>3rd-year CSE student at MIT Aurangabad | Developer & Tech Explorer | Learning Python, Web Development & AI | Building projects, experimenting with new technologies, and turning ideas into reality.</em>
